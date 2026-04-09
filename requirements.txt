@@ -1,0 +1,12 @@
+
+# Core runtime
+ollama>=0.1.0
+pyaudio>=0.2.14
+numpy>=1.24.0
+
+# Kokoro TTS
+kokoro>=0.1.0
+torch>=2.0.0
+
+# Dev / testing
+pytest>=8.0.0
